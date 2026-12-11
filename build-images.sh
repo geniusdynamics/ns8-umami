@@ -18,8 +18,7 @@ reponame="umami"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=ghcr.io/umami-software/umami
-umami_version=postgresql-v2.19.0
-
+umami_version=postgresql-v2.20.2
 # Create a new empty container image
 container=$(buildah from scratch)
 
